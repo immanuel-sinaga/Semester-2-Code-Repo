@@ -1,0 +1,9 @@
+div{
+    padding: 3px;
+    color: white;
+}
+div.luar{
+    background-image: url("../hhe.jpg");
+    background-size: cover;
+    width: 200px;
+}

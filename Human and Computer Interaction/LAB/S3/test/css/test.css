@@ -1,0 +1,21 @@
+div{
+    margin: 10px;
+    padding: 10px;
+    font-family: arial;
+    font-size:15pt;
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    border-radius: 10px;
+}
+div.pertama{
+    color: white;
+    background-color: red;  
+}
+div#kedua{
+    color: white;
+    background-color: blue;  
+}
+
+a:link{color: white;}
+a:hover{color: orange;}
